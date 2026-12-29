@@ -1,0 +1,10 @@
+# OPTIONAL heavy AI add-ons (several GB incl. PyTorch). Install only if you need them:
+#   pip install -r backend/requirements-ai.txt
+# Without them the app still works: topic relevance uses a keyword-overlap estimate and
+# audio transcription / video analysis are reported as "unavailable".
+sentence-transformers>=2.7.0   # better topic-relevance scoring
+faster-whisper>=1.0.0          # speech-to-text from audio
+opencv-python-headless>=4.8.0,<5   # face detection (OpenCV 5 removed CascadeClassifier)
+mediapipe>=0.10.0              # gesture & posture (needs .task model files)
+# deepface>=0.0.80             # experimental facial expressions
+# pyannote.audio>=3.1.0        # neural diarization (needs a HuggingFace token)

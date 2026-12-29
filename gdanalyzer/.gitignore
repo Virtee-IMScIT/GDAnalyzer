@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Local secrets & databases
+backend/data/.secret_key
+backend/data/*.db
+__pycache__/
+.pytest_cache/

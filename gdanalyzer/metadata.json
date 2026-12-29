@@ -1,0 +1,6 @@
+{
+  "name": "GDAnalyzer – AI-Based Group Discussion Evaluation System",
+  "description": "An intelligent AI assessment platform that automatically monitors, evaluates, and scores participants in group discussions using NLP, speech analysis, sentiment detection, and behavioral indicators.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

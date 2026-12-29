@@ -1,0 +1,329 @@
+/* ==========================================================================
+   GDAnalyzer Live Discussion & Evaluation Cockpit Styles
+   Replicating GDAnalyzer Live Discussion Dashboard.png
+   ========================================================================== */
+
+.evaluation-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Live Session Top Control Bar */
+.live-control-bar {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 18px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: var(--shadow-sm);
+}
+
+.live-topic-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.live-badge-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.live-recording-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  background-color: var(--danger-bg);
+  color: var(--danger);
+  border: 1px solid var(--danger-border);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.live-recording-badge .rec-pulse {
+  width: 8px;
+  height: 8px;
+  border-radius: var(--radius-full);
+  background-color: var(--danger);
+  animation: pulse-red 1.5s infinite;
+}
+
+@keyframes pulse-red {
+  0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(224, 82, 82, 0.7); }
+  70% { transform: scale(1); box-shadow: 0 0 0 6px rgba(224, 82, 82, 0); }
+  100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(224, 82, 82, 0); }
+}
+
+.live-topic-title {
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.live-timer-block {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.live-clock-display {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--sidebar-bg);
+  background-color: var(--card-bg-subtle);
+  padding: 8px 18px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+}
+
+/* Live Video Streams Grid */
+.video-streams-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.participant-video-card {
+  background-color: #0F172A;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  position: relative;
+  aspect-ratio: 16 / 10;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 2px solid #1E293B;
+  transition: all var(--transition-fast);
+}
+
+.participant-video-card.active-speaker {
+  border-color: #38BDF8;
+  box-shadow: 0 0 24px rgba(56, 189, 248, 0.4);
+}
+
+.video-header-overlay {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.7) 0%, transparent 100%);
+  z-index: 2;
+}
+
+.participant-name-tag {
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.speaking-status-pill {
+  padding: 3px 8px;
+  border-radius: var(--radius-full);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.speaking-status-pill.speaking {
+  background-color: #0284C7;
+  color: white;
+  animation: pulse-blue 1.5s infinite;
+}
+
+.speaking-status-pill.listening {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #CBD5E1;
+}
+
+@keyframes pulse-blue {
+  0% { opacity: 0.8; }
+  50% { opacity: 1; }
+  100% { opacity: 0.8; }
+}
+
+.video-body-avatar {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.avatar-large-circle {
+  width: 76px;
+  height: 76px;
+  border-radius: var(--radius-full);
+  background: linear-gradient(135deg, #1E293B 0%, #334155 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  font-weight: 700;
+  color: white;
+  border: 3px solid #475569;
+}
+
+.participant-video-card.active-speaker .avatar-large-circle {
+  border-color: #38BDF8;
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.6);
+}
+
+.video-footer-overlay {
+  padding: 12px;
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.8) 0%, transparent 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  z-index: 2;
+}
+
+.video-stats-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11px;
+  color: #94A3B8;
+}
+
+.live-waveform {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  height: 18px;
+}
+
+.wave-bar {
+  width: 3px;
+  height: 6px;
+  background-color: #475569;
+  border-radius: var(--radius-full);
+  transition: height 100ms ease;
+}
+
+.active-speaker .wave-bar {
+  background-color: #38BDF8;
+  animation: wave 1s infinite alternate;
+}
+
+.active-speaker .wave-bar:nth-child(2) { animation-delay: 0.2s; }
+.active-speaker .wave-bar:nth-child(3) { animation-delay: 0.4s; }
+.active-speaker .wave-bar:nth-child(4) { animation-delay: 0.1s; }
+.active-speaker .wave-bar:nth-child(5) { animation-delay: 0.3s; }
+
+@keyframes wave {
+  0% { height: 4px; }
+  100% { height: 18px; }
+}
+
+/* 2-Column Split: Real-time Transcript & Real-time AI Metrics */
+.live-analysis-split {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 24px;
+}
+
+.transcript-feed-card {
+  height: 480px;
+  display: flex;
+  flex-direction: column;
+}
+
+.transcript-scroll-area {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.transcript-entry {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px 14px;
+  background-color: var(--card-bg-subtle);
+  border-radius: var(--radius-md);
+  border-left: 3px solid var(--border-color);
+  transition: all var(--transition-fast);
+}
+
+.transcript-entry.current {
+  background-color: #EFF6FF;
+  border-left-color: var(--primary);
+  box-shadow: 0 2px 6px rgba(56, 103, 245, 0.1);
+}
+
+.transcript-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: var(--text-xs);
+}
+
+.speaker-badge-tag {
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.transcript-timestamp {
+  font-family: var(--font-mono);
+  color: var(--text-muted);
+}
+
+.transcript-speech-text {
+  font-size: 14px;
+  color: var(--text-primary);
+  line-height: 1.5;
+}
+
+/* Real-Time Metrics Sidebar */
+.live-metrics-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.metric-bar-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.metric-bar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.metric-bar-track {
+  width: 100%;
+  height: 8px;
+  background-color: #E2E8F0;
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.metric-bar-val {
+  height: 100%;
+  border-radius: var(--radius-full);
+  transition: width 0.3s ease;
+}

@@ -1,0 +1,30 @@
+# Node.js
+node_modules/
+npm-debug.log*
+bun.lockb
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Build files
+dist/
+build/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Exclude downloaded ZIP archives
+gdanalyzer/public/assets/aistudio/*.zip

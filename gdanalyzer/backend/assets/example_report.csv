@@ -1,0 +1,109 @@
+# DEMO DATA - invented sample transcript, not a real discussion and not an evaluation result.
+# Topic: Will AI replace human jobs?
+# Generated: 2026-10-21 11:13
+# Embedder: bag-of-words (test embedder, not semantic)
+# Relevance thresholds: relevant >= 0.45, borderline >= 0.3
+# Score weights (normalised): relevance=0.40, participation=0.30, structure=0.20, initiative=0.10, speech_quality=0.00, novelty=0.00
+# Note: MEASURED = timestamps taken from audio transcription; ESTIMATED = typed, pasted or edited timestamps; EXPERIMENTAL = optional visual indicators (approximate); UNAVAILABLE = could not be computed for this input (nothing is invented).
+# Note: Overall Practice Score is a transparent rule-based indicator calculated from measurable discussion features. It is not a trained ML prediction, hiring score, psychological assessment, or guarantee of interview performance.
+# Note: Scores (0-100) are rule-based practice indicators, not predictions from a trained model, and not a measure of intelligence, personality, confidence or job suitability. Weights and thresholds used for this report are listed below.
+# Note: Similarity is an estimate of how close a contribution's wording and meaning is to the topic. It is not a probability and not proof that a point is right, wrong or off-topic.
+# Note: Participation compares your share of talk with an equal share. Speaking more does not mean performing better.
+# Note: Structure is a heuristic indicator based on reasoning/example markers. It does not evaluate the actual quality, correctness, depth, or logic of an argument.
+# Note: Initiative is estimated from how early a participant contributes. It does not measure leadership or confidence.
+# Note: Repetition detection identifies turns with high semantic similarity. It does not prove that the participant repeated an idea unnecessarily.
+# Note: Words per minute is words divided by the speaking time of the transcript segments; it is compared with a configurable descriptive range, not judged good or bad.
+# Note: Filler words are found with a configurable word list. Words like 'like' or 'actually' are counted only when set off by commas, so counts are approximate. Speech-to-text often omits 'um/uh', so audio transcripts tend to under-count fillers.
+# Note: Pauses are silent gaps inside one speaker's speech and are only measured when timestamps come from audio transcription; typed or pasted timestamps are estimates and are never used for pauses.
+# Note: The Speech Fluency Indicator combines filler rate, pause share and long pauses with the weights in config.py. It reflects measurable disfluencies only, not language ability, confidence or communication skill.
+# Note: Time Utilization Indicator compares speaking time with an allotted slot. It is not a rule violation unless the discussion really used fixed speaking slots.
+# Note: Vocabulary Diversity Indicator = unique words / total words. It falls as speeches get longer and does not measure intelligence or language proficiency.
+# Note: Contribution Novelty Indicator compares each turn with earlier turns using semantic similarity. 'Potentially new contribution' is an estimate, not proof that someone generated a new idea.
+# Note: Sentiment analysis estimates the emotional tone of the words used; it does not determine a person's actual emotions or personality.
+# Note: These indicators are automated estimates for practice and demonstration. They are not psychological assessments, hiring decisions, or definitive measures of ability.
+# Note: These indicators are automated estimates for practice and demonstration. They are not psychological assessments, hiring decisions, or definitive measures of ability. Visual analysis is approximate and much less reliable than transcript statistics.
+# Note: Visual indicators describe the visible camera view and may be associated with speaker turns only when the user explicitly chooses that workflow. They cannot reliably identify which participant is speaking unless the user explicitly provides that association; the app does not match faces to speakers.
+# This is practice feedback from simple, transparent measurements - not a definitive assessment of ability or a hiring decision.
+# Data quality legend: MEASURED = timestamps taken from audio transcription; ESTIMATED = typed, pasted or edited timestamps; EXPERIMENTAL = optional visual indicators (approximate); UNAVAILABLE = could not be computed for this input (nothing is invented).
+
+# PARTICIPATION
+speaker,turns,words,speaking_seconds,time_share_pct,word_share_pct,first_turn_index,allocated_seconds,used_seconds,utilization_pct,remaining_seconds,over_slot,utilization_label,timing_basis
+Asha,2,35,27.0,40.9,36.8,0,120.0,27.0,22.5,93.0,False,Time Utilization Indicator,ESTIMATED
+Chen,2,31,21.0,31.8,32.6,2,120.0,21.0,17.5,99.0,False,Time Utilization Indicator,ESTIMATED
+Ben,2,29,18.0,27.3,30.5,1,120.0,18.0,15.0,102.0,False,Time Utilization Indicator,ESTIMATED
+
+# OVERALL PRACTICE SCORE
+speaker,overall_practice_score,relevance,participation,structure_heuristic,initiative,speech_fluency_indicator,contribution_novelty_indicator
+Asha,59.0,16.9,74.1,100.0,100.0,42.9,100.0
+Chen,52.0,0.0,86.8,100.0,60.0,100.0,100.0
+Ben,31.2,0.0,77.3,0.0,80.0,65.5,100.0
+
+# SPEECH QUALITY
+speaker,words,speaking_seconds,timing_basis,wpm,pace_vs_configured_range,filler_count,fillers_per_100_words,pause_count,pause_total_seconds,pause_average_seconds,pause_longest_seconds,pause_long_count,pause_note,speech_fluency_indicator,fluency_note
+Asha,35,27.0,ESTIMATED,77.78,below the configured range,2,5.71,,,,,,Pause analysis unavailable: it needs timestamps measured from audio transcription (not typed or pasted timestamps).,42.9,"Computed without: pause_ratio, long_pauses (not measurable for this input)."
+Chen,31,21.0,ESTIMATED,88.57,below the configured range,0,0.0,,,,,,Pause analysis unavailable: it needs timestamps measured from audio transcription (not typed or pasted timestamps).,100.0,"Computed without: pause_ratio, long_pauses (not measurable for this input)."
+Ben,29,18.0,ESTIMATED,96.67,below the configured range,1,3.45,,,,,,Pause analysis unavailable: it needs timestamps measured from audio transcription (not typed or pasted timestamps).,65.5,"Computed without: pause_ratio, long_pauses (not measurable for this input)."
+
+# CONTENT ANALYSIS
+speaker,relevance_score,structure_heuristic_score,total_words,unique_words,vocabulary_diversity_ttr,repeated_word_count,top_repeated_words,potentially_new_turns,potentially_repeated_turns,novelty_indicator_pct_new
+Asha,16.9,100.0,35,32,0.91,0,,2,0,100.0
+Chen,0.0,100.0,31,31,1.0,0,,2,0,100.0
+Ben,0.0,0.0,29,27,,0,,2,0,100.0
+
+# TEXT TONE
+speaker,sentences_judged,positive_pct,neutral_pct,negative_pct
+Asha,2,50.0,50.0,0.0
+Chen,2,0.0,100.0,0.0
+Ben,2,100.0,0.0,0.0
+
+# VISUAL INDICATORS
+# No video was analysed (audio/transcript only).
+
+# FEEDBACK
+speaker,type,message,evidence
+Asha,improve,"Some contributions looked weakly connected to the topic. Try linking each point back to the question being discussed. For example: ""Because technology changes quickly, workers should keep learning new s...""",1 of 2 judged contribution(s) were below the off-topic threshold (mean relevance 17/100). Similarity is an estimate.
+Asha,strength,Your share of the discussion was reasonably balanced.,41% of speaking time among labelled speakers vs a 33% equal share.
+Asha,improve,Aim for a few more turns so you can respond to others' points.,2 turn(s); target is 3.
+Asha,strength,You often used reasons or examples to support your points.,Reasoning/example wording found in at least 50% of your turns.
+Asha,improve,Try replacing filler words with a short silent pause.,"2 filler word(s), 5.7 per 100 words ('um' x1, 'uh' x1). Filler detection is a word-list heuristic."
+Asha,improve,You used a small part of the available speaking time; consider developing your points further.,Used 27 s of 120 s (22%). Timing is estimated.
+Chen,improve,"Some contributions looked weakly connected to the topic. Try linking each point back to the question being discussed. For example: ""For example, factories already use robots, however people are still ne...""",2 of 2 judged contribution(s) were below the off-topic threshold (mean relevance 0/100). Similarity is an estimate.
+Chen,strength,Your share of the discussion was reasonably balanced.,32% of speaking time among labelled speakers vs a 33% equal share.
+Chen,improve,Aim for a few more turns so you can respond to others' points.,2 turn(s); target is 3.
+Chen,strength,You often used reasons or examples to support your points.,Reasoning/example wording found in at least 50% of your turns.
+Chen,improve,You used a small part of the available speaking time; consider developing your points further.,Used 21 s of 120 s (18%). Timing is estimated.
+Ben,improve,"Some contributions looked weakly connected to the topic. Try linking each point back to the question being discussed. For example: ""My favourite sport is cricket, you know, and I watched a great match y...""",2 of 2 judged contribution(s) were below the off-topic threshold (mean relevance 0/100). Similarity is an estimate.
+Ben,strength,Your share of the discussion was reasonably balanced.,27% of speaking time among labelled speakers vs a 33% equal share.
+Ben,improve,Aim for a few more turns so you can respond to others' points.,2 turn(s); target is 3.
+Ben,improve,"Try supporting your main points with specific examples or reasons (e.g. 'for example...', 'because...').",Score 0/100 from the structure marker heuristic (it cannot judge the quality of reasoning).
+Ben,improve,You used a small part of the available speaking time; consider developing your points further.,Used 18 s of 120 s (15%). Timing is estimated.
+
+# LIMITATIONS
+# MEASURED = timestamps taken from audio transcription; ESTIMATED = typed, pasted or edited timestamps; EXPERIMENTAL = optional visual indicators (approximate); UNAVAILABLE = could not be computed for this input (nothing is invented).
+# Overall Practice Score is a transparent rule-based indicator calculated from measurable discussion features. It is not a trained ML prediction, hiring score, psychological assessment, or guarantee of interview performance.
+# Scores (0-100) are rule-based practice indicators, not predictions from a trained model, and not a measure of intelligence, personality, confidence or job suitability. Weights and thresholds used for this report are listed below.
+# Similarity is an estimate of how close a contribution's wording and meaning is to the topic. It is not a probability and not proof that a point is right, wrong or off-topic.
+# Participation compares your share of talk with an equal share. Speaking more does not mean performing better.
+# Structure is a heuristic indicator based on reasoning/example markers. It does not evaluate the actual quality, correctness, depth, or logic of an argument.
+# Initiative is estimated from how early a participant contributes. It does not measure leadership or confidence.
+# Repetition detection identifies turns with high semantic similarity. It does not prove that the participant repeated an idea unnecessarily.
+# Words per minute is words divided by the speaking time of the transcript segments; it is compared with a configurable descriptive range, not judged good or bad.
+# Filler words are found with a configurable word list. Words like 'like' or 'actually' are counted only when set off by commas, so counts are approximate. Speech-to-text often omits 'um/uh', so audio transcripts tend to under-count fillers.
+# Pauses are silent gaps inside one speaker's speech and are only measured when timestamps come from audio transcription; typed or pasted timestamps are estimates and are never used for pauses.
+# The Speech Fluency Indicator combines filler rate, pause share and long pauses with the weights in config.py. It reflects measurable disfluencies only, not language ability, confidence or communication skill.
+# Time Utilization Indicator compares speaking time with an allotted slot. It is not a rule violation unless the discussion really used fixed speaking slots.
+# Vocabulary Diversity Indicator = unique words / total words. It falls as speeches get longer and does not measure intelligence or language proficiency.
+# Contribution Novelty Indicator compares each turn with earlier turns using semantic similarity. 'Potentially new contribution' is an estimate, not proof that someone generated a new idea.
+# Sentiment analysis estimates the emotional tone of the words used; it does not determine a person's actual emotions or personality.
+# These indicators are automated estimates for practice and demonstration. They are not psychological assessments, hiring decisions, or definitive measures of ability.
+# These indicators are automated estimates for practice and demonstration. They are not psychological assessments, hiring decisions, or definitive measures of ability. Visual analysis is approximate and much less reliable than transcript statistics.
+# Visual indicators describe the visible camera view and may be associated with speaker turns only when the user explicitly chooses that workflow. They cannot reliably identify which participant is speaking unless the user explicitly provides that association; the app does not match faces to speakers.
+
+# TURNS
+index,speaker,start_seconds,text,words,similarity,points,label
+0,Asha,0.0,"I think, um, AI will automate many repetitive jobs, but it will also create new roles that did not exist before.",21,0.3,33.7,Borderline
+1,Ben,14.0,"My favourite sport is cricket, you know, and I watched a great match yesterday.",14,0.0,0.0,Off-topic
+2,Chen,20.0,"For example, factories already use robots, however people are still needed to design and maintain them.",16,0.0,0.0,Off-topic
+3,Asha,35.0,"Because technology changes quickly, workers should keep learning new skills, uh, especially digital skills.",14,0.0,0.0,Off-topic
+4,Ben,48.0,"I agree that learning new skills matters, especially digital skills for jobs of the future.",15,0.14,0.0,Off-topic
+5,Chen,60.0,Governments could also fund retraining programmes so that displaced workers can move into new industries.,15,0.0,0.0,Off-topic

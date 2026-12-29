@@ -1,0 +1,14 @@
+/* ==========================================================================
+   GDAnalyzer Main Global Stylesheet
+   Pure Custom CSS Design System (Zero External UI Libraries)
+   ========================================================================== */
+@import "./styles/variables.css";
+@import "./styles/global.css";
+@import "./styles/layout.css";
+@import "./styles/components.css";
+@import "./styles/auth.css";
+@import "./styles/dashboard.css";
+@import "./styles/evaluation.css";
+@import "./styles/reports.css";
+@import "./styles/responsive.css";
+@import "./styles/reference.css";

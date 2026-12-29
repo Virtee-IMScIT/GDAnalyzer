@@ -1,0 +1,215 @@
+/* ==========================================================================
+   GDAnalyzer Dashboard Styles
+   Replicating AI-Powered Group Discussion Dashboard.png & Evaluation Dashboard
+   ========================================================================== */
+
+.dashboard-container {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* Dashboard Banner */
+.welcome-banner {
+  background: linear-gradient(135deg, #101A35 0%, #1A284F 50%, #2E2558 100%);
+  border-radius: var(--radius-xl);
+  padding: 32px 36px;
+  color: white;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(16, 26, 53, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.welcome-banner::after {
+  content: '';
+  position: absolute;
+  right: -50px;
+  top: -50px;
+  width: 320px;
+  height: 320px;
+  background: radial-gradient(circle, rgba(135, 85, 232, 0.3) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.banner-content {
+  max-width: 600px;
+  z-index: 2;
+}
+
+.banner-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  background: rgba(255, 255, 255, 0.12);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #38BDF8;
+  margin-bottom: 12px;
+}
+
+.banner-title {
+  font-size: var(--text-2xl);
+  font-weight: 800;
+  color: white;
+  margin-bottom: 8px;
+}
+
+.banner-description {
+  font-size: var(--text-base);
+  color: #94A3B8;
+  line-height: 1.5;
+}
+
+.banner-actions {
+  z-index: 2;
+  display: flex;
+  gap: 12px;
+}
+
+/* KPI 4-Column Grid */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* Main Dashboard Analytics Grid (2 Columns: Activity Chart & Performance Radar/Distribution) */
+.analytics-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+}
+
+.chart-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.chart-legend {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.legend-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: var(--radius-full);
+}
+
+.legend-dot.blue { background-color: var(--primary); }
+.legend-dot.purple { background-color: var(--ai-purple); }
+.legend-dot.emerald { background-color: var(--success); }
+
+/* Quick Actions Card */
+.quick-actions-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.quick-action-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  background-color: var(--card-bg-subtle);
+  text-decoration: none;
+  transition: all var(--transition-fast);
+}
+
+.quick-action-item:hover {
+  background-color: white;
+  border-color: var(--primary);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm);
+}
+
+.quick-action-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.quick-action-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-md);
+  background: white;
+  border: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+}
+
+.quick-action-title {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.quick-action-desc {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+/* Recent GD Sessions Grid & Table */
+.recent-sessions-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.session-meta-cell {
+  display: flex;
+  flex-direction: column;
+}
+
+.session-title-link {
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: var(--text-sm);
+}
+
+.session-title-link:hover {
+  color: var(--primary);
+}
+
+.session-topic-tag {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.score-badge-circle {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: var(--text-sm);
+  background: var(--ai-gradient-subtle);
+  border: 2px solid var(--primary);
+  color: var(--primary);
+}
